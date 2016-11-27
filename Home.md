@@ -39,7 +39,7 @@ This parser uses Bison augmented with plenty of C code.  It has (we hope) enough
 
 So a typical Treebank tree for "John loves Mary" would yield output like the following:
 
-[John, [loves, Mary]]:type(type(type(loves, _)@type(Mary, _),_)@type(John, _), s)
+[John, [loves, Mary]]:type(type(type(loves, \_)@type(Mary, \_),\_)@type(John, \_), s)
 
 The bare syntactic tree appears on the left of the colon, the unsubtyped lambda term appears on the right of the colon.  A lambda term is "unsubtyped" when only the sentence types are known; the internal subterm types are left as underscores rather than explicitly labeled.
 
