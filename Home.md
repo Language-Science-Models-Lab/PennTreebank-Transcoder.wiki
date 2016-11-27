@@ -43,6 +43,13 @@ So a typical Treebank tree for "John loves Mary" would yield output like the fol
 
 The bare syntactic tree appears on the left of the colon, the unsubtyped lambda term appears on the right of the colon.  A lambda term is "unsubtyped" when only the sentence types are known; the internal subterm types are left as underscores rather than explicitly labeled.
 
+The lambda terms here are always application terms.  This is notated as the functor type(head, \_) applying by the '@' operator to the argument type(arg, \_).  The whole term also has the same data structure:
+
+type(type(head, \_)@type(arg, \_), \_)
+
+The functor/argument for the terms are just the ones that were identified in the preprocessing stage by Eisner's scripts.
+
+
 Well, that's all for now.  This code does not work perfectly at the moment, although it does succeed on very many Treebank sentences.  The problems lie with the lexer and maybe a couple of parsing rules in the grammar.  We invite anyone interested in getting a lambda-term Treebank to help fix the code and perfect how well it parses the Penn Treebank.
 
 
